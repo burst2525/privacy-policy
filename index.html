@@ -133,8 +133,8 @@
   <div class="wrap">
     <header>
       <h1>プライバシーポリシー（Privacy Policy）</h1>
-      <p>当開発者が Chrome ウェブストアにて提供するブラウザ拡張機能（全ツール共通）のプライバシー保護方針です。</p>
-      <span class="meta">最終更新日：2026年12月7日</span>
+      <p>当開発者が Chrome ウェブストアにて提供するブラウザ拡張機能（全ツール共通）のプライバシー保護方針・免責事項です。</p>
+      <span class="meta">最終更新日：2026年12月10日</span>
     </header>
 
     <section class="card" id="apps">
@@ -145,25 +145,29 @@
           <div class="tool-name">案件フィルタ (CrowdFilter)</div>
           <div class="tool-desc">クラウドワークス・ランサーズ向け 地雷クライアント永久ブロック＆狙い目案件ハイライト</div>
         </div>
-        <div class="tool-item" id="mer-search">
-          <div class="tool-name">メルサーチ (MerSearch)</div>
-          <div class="tool-desc">メルカリ向け 実勢相場・ノイズ除外・最大仕入許容額チェッカー</div>
+        <div class="tool-item" id="ec-csv">
+          <div class="tool-name">EC経費CSV</div>
+          <div class="tool-desc">Amazon・楽天市場の注文履歴を freee・マネーフォワード・弥生規定形式および領収書URL付汎用CSVへローカル変換するツール</div>
+        </div>
+        <div class="tool-item" id="affi-stock">
+          <div class="tool-name">アフィリ在庫切れ検知 (AffiStock)</div>
+          <div class="tool-desc">記事内のAmazon・楽天アフィリエイトリンクの在庫切れ・販売終了・404を検知するツール</div>
+        </div>
+        <div class="tool-item" id="qoo10-profit">
+          <div class="tool-name">Qoo10利益チェッカー</div>
+          <div class="tool-desc">Qoo10向け メガ割・手数料・実質利益チェッカー</div>
         </div>
         <div class="tool-item" id="yahu-search">
           <div class="tool-name">ヤフサーチ (YahuSearch)</div>
           <div class="tool-desc">ヤフオク!向け 実勢相場・ノイズ除外・最大仕入許容額チェッカー</div>
         </div>
-        <div class="tool-item" id="ec-csv">
-          <div class="tool-name">EC経費CSV</div>
-          <div class="tool-desc">Amazon・楽天市場 注文履歴の会計ソフト向けCSV変換ツール</div>
+        <div class="tool-item" id="mer-search">
+          <div class="tool-name">メルサーチ (MerSearch)</div>
+          <div class="tool-desc">メルカリ向け 実勢相場・ノイズ除外・最大仕入許容額チェッカー</div>
         </div>
         <div class="tool-item" id="import-cost">
           <div class="tool-name">個人輸入関税チェッカー</div>
           <div class="tool-desc">海外ECサイト向け 関税・消費税・実質総額シミュレーター</div>
-        </div>
-        <div class="tool-item" id="qoo10-profit">
-          <div class="tool-name">Qoo10利益チェッカー</div>
-          <div class="tool-desc">Qoo10向け メガ割・手数料・実質利益チェッカー</div>
         </div>
       </div>
     </section>
@@ -174,20 +178,22 @@
       <ul>
         <li>ユーザーが設定したフィルタ条件、NGワード、手数料・送料・目標利益などの計算設定</li>
         <li>ユーザーが登録したブロック対象ID・メモ、一時的な相場キャッシュまたはクライアント信頼度キャッシュ</li>
+        <li><strong>EC経費CSV の設定・履歴データ：</strong>デフォルト勘定科目、会計処理モード（未決済／決済済み）、備考・メモ欄への領収書URL追記ON/OFF、重複スキップ用の出力済み注文番号、ローカル利用回数およびレビュー案内非表示設定</li>
         <li>有料プラン（PRO版）のライセンス有効状態フラグ</li>
       </ul>
+      <p>また、<code>EC経費CSV</code> で複数ページ一括取得を実行する際、ページ遷移中の途中経過を一時保持するためブラウザの <code>sessionStorage</code> を使用します（処理完了時またはタブを閉じた時点で自動的に消去されます）。</p>
       <div class="note-box">
         <strong>個人情報の非収集について：</strong><br>
-        各拡張機能は、ユーザーの氏名、住所、電話番号、パスワード、クレジットカード情報、閲覧履歴などの個人情報を開発者のサーバーへ収集・保存することは一切ありません。
+        各拡張機能は、ユーザーの氏名、住所、電話番号、パスワード、クレジットカード情報、注文履歴、閲覧履歴などの個人情報を開発者のサーバーへ収集・保存することは一切ありません。CSV出力等のデータ処理はすべてユーザーのブラウザ内（ローカル）で完結します。
       </div>
     </section>
 
     <section class="card">
       <h2>3. 外部送信および決済代行サービスについて</h2>
-      <p>各拡張機能は、現在ブラウザ上に表示されているページ内容（DOM）のみをローカル環境で解析して機能を提供します。</p>
+      <p>各拡張機能は、対象サイトの画面上に表示された情報（DOM）をローカル環境で解析して機能を提供します。</p>
       <ul>
-        <li><strong>開発者サーバーへのデータ送信ゼロ：</strong>検索キーワード、閲覧ページ、注文履歴、ブロックリスト等を開発者の外部サーバーへ送信することは一切ありません。</li>
-        <li><strong>無断巡回・自動スクレイピングの禁止：</strong>ユーザーが実際に開いていないページへのバックグラウンド自動アクセスや連続取得は行いません。</li>
+        <li><strong>開発者サーバーへのデータ送信ゼロ：</strong>検索キーワード、閲覧ページ、注文履歴（注文日・注文番号・商品名・金額・領収書URL等）、ブロックリスト等を開発者の外部サーバーへ送信することは一切ありません。</li>
+        <li><strong>バックグラウンドでの無断収集の禁止：</strong>ユーザーの明示的な操作なしにバックグラウンドで外部ページへ自動アクセス・データ収集を行うことはありません（<code>EC経費CSV</code> の複数ページ一括取得機能も、ユーザーが明示的に実行ボタンを押した場合に限り、同一タブ内で安全待機を挟みながら画面表示内容をローカルでCSV化します）。</li>
         <li><strong>有料プラン（PRO版）の決済通信：</strong>PRO版の購入および購入状態の照合を行う場合に限り、決済代行サービスである <strong>ExtensionPay（Stripe）</strong> との間で必要な認証通信を行います。決済情報の管理は Stripe のプライバシーポリシーおよびセキュリティ基準に準拠します。</li>
       </ul>
     </section>
@@ -199,11 +205,22 @@
 
     <section class="card">
       <h2>5. データの削除方法</h2>
-      <p>ブラウザ内に保存されたすべての設定データおよびキャッシュは、各拡張機能内のリセット・消去ボタン、または Chrome からの拡張機能アンインストールによって完全に削除されます。</p>
+      <p>ブラウザ内に保存されたすべての設定データおよびキャッシュは、各拡張機能内のリセット・消去機能、または Chrome からの拡張機能アンインストールによって完全に削除されます。</p>
     </section>
 
     <section class="card">
-      <h2>6. ポリシーの変更およびお問い合わせ</h2>
+      <h2>6. 免責事項および特定商取引法に基づく表記（有料PRO版）</h2>
+      <ul>
+        <li><strong>非公式ツールについて：</strong>各拡張機能は個人開発による非公式ツールであり、Amazon.co.jp、楽天市場、クラウドワークス、ランサーズ、freee株式会社、株式会社マネーフォワード、弥生株式会社および関連各社とは一切関係ありません。</li>
+        <li><strong>動作保証について：</strong>対象Webサイトの画面仕様・HTML構造の変更やアカウント固有の表示差異により、一時的または将来的に正常動作しなくなる場合があります。仕様変更に伴う動作保証は致しかねます。</li>
+        <li><strong>税務・会計判断について：</strong><code>EC経費CSV</code> は経理入力の補助を目的としたツールであり、電子帳簿保存法の保存要件、インボイス制度の適格性、軽減税率（8%／10%）区分、勘定科目などの最終的な税務・会計判断は、利用者ご自身の責任において税理士または所轄税務署へご確認ください。</li>
+        <li><strong>有料PRO版の返金条件等：</strong>有料プラン（買い切り・月額/年額課金なし）は決済代行（ExtensionPay / Stripe）経由での即時決済・即時有効化となります。デジタルコンテンツの性質上、決済完了後のお客様都合による返品・返金・キャンセルはお受けできません。必ず無料版で動作確認のうえご購入ください（決済直後に有効化されない等の技術的不具合がある場合はサポート窓口よりお問い合わせください）。</li>
+        <li><strong>事業者情報の開示：</strong>特定商取引法に基づく販売事業者名・所在地・連絡先については、開示請求があった場合に遅滞なくメールにて開示いたします。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. ポリシーの変更およびお問い合わせ</h2>
       <p>本プライバシーポリシーは、法令の改正や拡張機能のアップデート等に伴い、予告なく改定される場合があります。改定後の内容は本ページに掲載した時点で効力を生じるものとします。</p>
       <p>本プライバシーポリシーまたは各拡張機能に関するお問い合わせは、Chrome ウェブストア各アイテムページの「サポート」タブよりご連絡ください。</p>
     </section>
